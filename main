@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>100 Gründe, am Leben zu bleiben</title>
+  <meta name="description" content="100 Gründe, warum es sich lohnt weiterzumachen.">
+  <meta property="og:title" content="100 Gründe, am Leben zu bleiben">
+  <meta property="og:description" content="100 Gründe, warum es sich lohnt weiterzumachen.">
+  <meta name="twitter:card" content="summary">
+  <style>
+    :root{
+      --bg:#fef6e4;       /* Pastell Theme */
+      --card:#ffffff;
+      --accent:#ff8fab;
+      --muted:#5e5e5e;
+    }
+
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,var(--bg),#ffffff); color:#0b1220; transition:background 0.3s ease}
+    header{background:var(--card); padding:28px 18px; box-shadow:0 4px 20px rgba(0,0,0,0.06); text-align:center}
+    header h1{margin:0; font-size:1.8rem; color:var(--accent)}
+    main{max-width:720px; margin:40px auto; padding:0 18px;}
+    ol{padding-left:22px; line-height:1.7}
+    li{margin-bottom:8px}
+    footer{text-align:center; margin:50px 0}
+    a.button{display:inline-block; background:var(--accent); color:white; padding:14px 26px; border-radius:12px; text-decoration:none; font-weight:600; transition:background 0.2s}
+    a.button:hover{background:#ff729d}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>100 Gründe am Leben zu bleiben</h1>
+  </header>
+  <main>
+    <ol>
+      <li>1. Die Wärme der Sonne auf deiner Haut</li>
+      <li>2. Die Sterne nachts sehen</li>
+      <li>3. Der Duft von frischem Kaffee am Morgen</li>
+      <li>4. Wenn eine streunende Katze sich streicheln lässt</li>
+      <li>5. Der erste Schluck Wasser, wenn man durstig ist</li>
+      <li>6. Der Wind an einem lauen Sommertag</li>
+      <li>7. Wie sich dein Bett nach einem anstrengenden Tag anfühlt</li>
+      <li>8. Der Moment, wenn Du Dein Lieblingslied irgendwo hörts</li>
+      <li>9. Umarmungen</li>
+      <li>10. Das Gefühl, wenn Du weißt, es geht heute in den Urlaub</li>
+      <li>11. Dein Lieblingsessen</li>
+      <li>12. Weihnachtsdeko</li>
+      <li>13. Das erste Mal auf ein crunchy Blatt treten, wenn Herbst ist</li>
+      <li>14. Regen</li>
+      <li>15. Eine Sternschnuppe zu sehen</li>
+      <li>16. Für Deine Freunde</li>
+      <li>17. Für Deine Familie</li>
+      <li>18. Das Gefühl, wenn Du ein neues Outfit trägst</li>
+      <li>19. Wenn der Mond größer als sonst am Himmel scheint</li>
+      <li>20. Romantische Komödien</li>
+      <li>21. Deine Haustiere</li>
+      <li>22. Für andere Backen</li>
+      <li>23. Das Gefühl, wenn die Wohnung frisch geputzt ist</li>
+      <li>24. Das Llieblingslied im Auto mitsingen</li>
+      <li>25. Den perfekten Lippenstift finden</li>
+      <li>26. Um Kürbisse zu schnitzen</li>
+      <li>27. Um zu sehen, wie ich 50 Jahren aussehe</li>
+      <li>28. Einen geliebten Menschen nach langer Zeit wiederzusehen</li>
+      <li>29. Kreativ sein</li>
+      <li>30. Wenn ein Baby Dich anlächelt</li>
+      <li>31. Eine warme Dusche oder Bad wenn Dir kalt ist</li>
+      <li>32. Schöne Fingernägel</li>
+      <li>33. Die Tatsache, dass Du auch in diesem Leben neu anfangen kannst</li>
+      <li>34. Das Gefühl, wenn Du etwas erreicht hast, worauf Du sehr gehofft hast</li>
+      <li>35. Kühe die dich abschlabbern, wenn Du sie streichelst</li>
+      <li>36. Softeis</li>
+      <li>37. Das Lächeln im Gesicht deiner Lieben, wenn sie Dich sehen</li>
+      <li>38. Babylachen</li>
+      <li>39. Wenn Du die Konzertkarten kriegst</li>
+      <li>40. Pre-Shower Makeup</li>
+      <li>41. Wenn Du im Gym Fortschritte siehst</li>
+      <li>42. Neue Tattoos</li>
+      <li>43. Silvester</li>
+      <li>44. Im Wald spazieren gehen</li>
+      <li>45. Neue Kunst erschaffen zu können</li>
+      <li>46. Kerzenlicht</li>
+      <li>47. Süße Katzenvideos</li>
+      <li>48. Für das nächste Album deiner Liebingskünstler</li>
+      <li>49. Das Gefühl, im Herbst Gilmore Girls weder anzuschauen</li>
+      <li>50. Gedanken sind nicht zwingend die Realität, versuch aus der Spirale rauszukommen: steh auf, beweg Dich und halt Deine Hände unter kaltes Wasser</li>
+      <li>51. Motorräder</li>
+      <li>52. Dein Lieblingssushi</li>
+      <li>53. Wenn ein Hund zu Dir kommt um gestreichelt zu werden</li>
+      <li>54. Das Meer</li>
+      <li>55. Ruhe</li>
+      <li>56. Windige Nächte</li>
+      <li>57. Wenn Du im Halbschlaf bist und hörst, wie es regnet</li>
+      <li>58. Die Atmosphäre vor einem Gewitter</li>
+      <li>59. Wenn Du eine neue Idee für etwas hast</li>
+      <li>60. Das Essen Deiner Oma</li>
+      <li>61. Der Moment, wo Du merkst, dass Dein neues Buch richtig gut ist</li>
+      <li>62. Kino Popcorn und Nachos</li>
+      <li>63. Wenn im Kino endlich der Film startet</li>
+      <li>64. Herbst-Spaziergänge</li>
+      <li>65. Die ersten Schneeflocken im Winter</li>
+      <li>66. Wenn Du das erste Weihnachtslied irgendwo hörst</li>
+      <li>67. Herbst</li>
+      <li>68. Deine eigenen Traditionen mit Deinen Freunden</li>
+      <li>69. Das Gefühl, wenn Du merkst, dass Du Dich langsam verliebst</li>
+      <li>70. Zu hören, wie die Person die Du liebst "Ich liebe Dich" zum ersten Mal sagt</li>
+      <li>71. Seifenblasen</li>
+      <li>72. Chips und Cola</li>
+      <li>73. Für den Abschluss, den Du immer wolltest</li>
+      <li>74. Die ganzen tollen Menschen, die Du noch kennenlernen wirst</li>
+      <li>75. Die ganzen tollen Menschen, die Du schon kennenlernen durftest auch, wenn sie nicht mehr Teil Deines Lebens sind</li>
+      <li>76. Im Frühling die ersten Knospen und Krokusse sehen zu können</li>
+      <li>77. Kuscheln</li>
+      <li>78. Mit einem Spaßgetränk und guter Musik kochen</li>
+      <li>79. Wenn ein neues Rezept super ankommt</li>
+      <li>80. Blöde Witze</li>
+      <li>81. Einen alten Schulkameraden den Du mochtest, random irgendwo zu sehen</li>
+      <li>82. Die ganzen Andenken, die Du noch sammeln wirst</li>
+      <li>83. Die ganzen Fotos die Du noch machen wirst</li>
+      <li>84. Wenn Du beim Einkaufen keiner an der Kasse steht</li>
+      <li>85. Bücherläden</li>
+      <li>86. Kaffee-Dates</li>
+      <li>87. Durch die Natur fahren</li>
+      <li>88. Händchen halten</li>
+      <li>89. Herbstdeko kaufen</li>
+      <li>90. Kastanien auf dem Boden sehen</li>
+      <li>91. Der Abdruck vom Lippenstift auf der Tasse</li>
+      <li>92. Wenn sich Menschen zuwinken</li>
+      <li>93. Für Versöhnungen</li>
+      <li>94. Wenn Dir jemand zuzwinkert</li>
+      <li>95. Die große Liebe finden</li>
+      <li>96. Die Dankbarkeit, die Du irgendwann spüren wirst, dass Du noch hier bist</li>
+      <li>97. Die Dankbarkeit, die ich irgendwann spüren werde, weil Du noch hier bist</li>
+      <li>98. Das Gefühl von Freude nachdem Du lange unter Depressionen gelitten hast</li>
+      <li>93. Warte noch 3 Sonnenuntergänge </li>
+      <li>100. Bleib für mich <3 </li>
+    </ol>
+    <footer>
+      <a class="button" href="https://www.telefonseelsorge.de/telefon/" target="_blank">Zur TelefonSeelsorge</a>
+    </footer>
+  </main>
+</body>
+</html>
